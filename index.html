@@ -37,13 +37,22 @@
   .age-enter{border:1px solid #ff95dc;border-radius:9px;background:#b82783;color:#fff;padding:13px 20px;font:bold 16px Arial,sans-serif;cursor:pointer}
   .age-enter:disabled{opacity:.42;cursor:not-allowed}
   .age-enter:not(:disabled):hover,.age-enter:not(:disabled):focus-visible{box-shadow:0 0 17px #ff63c8}
+
+  .youtube-screen{position:absolute;left:2.5%;top:0.5%;width:95%;height:90%;background:#101010;color:#fff;display:flex;flex-direction:column;justify-content:center;gap:4%;padding:7% 8%;font-family:Arial,sans-serif;container-type:inline-size;clip-path:polygon(0 20%,99% 0,100% 94%,3% 100%);transform:skewY(-3deg);pointer-events:none}
+  .yt-heading{font-size:10cqw;font-weight:bold;line-height:1}
+  .yt-logo{display:inline-block;background:#f00;color:#fff;border-radius:22%;padding:1% 3%;font-size:7cqw;vertical-align:middle}
+  .yt-name{font-size:5cqw;font-weight:bold}
+  .yt-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:4px;min-height:0}
+  .yt-grid img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4%}
+  .lamp{border-radius:25%}
 </style>
 </head>
 <body>
   <main class="scene" aria-label="Le Carnet de Leonida : explorez les objets du décor pour naviguer">
     <img class="decor" src="accueil-leonida.png" alt="Vanessia sur un transat face à la plage de Leonida, entourée d’objets à découvrir" draggable="false">
       <a class="zone map" href="https://www.gtabase.com/fr/gta-6/carte/" target="_blank" rel="noopener noreferrer" style="--x:27.4%;--y:27.0%;--w:10.2%;--h:17.0%;" aria-label="Carte de Leonida (GTA Base)" title="Carte de Leonida"></a>
-      <a class="zone tv" href="missions.html" style="--x:55.3%;--y:0.8%;--w:21.3%;--h:25.5%;" aria-label="Missions" title="Missions"></a>
+      <a class="zone tv" href="youtube.html" style="--x:55.3%;--y:0.8%;--w:21.3%;--h:25.5%;" aria-label="Sommaire des vidéos YouTube" title="Sommaire des vidéos YouTube"></a>
+      <a class="zone lamp" href="missions.html" style="--x:51.0%;--y:26.8%;--w:6.9%;--h:13.7%;" aria-label="Missions" title="Missions"></a>
       <a class="zone portrait" href="personnages.html" style="--x:78.7%;--y:0.5%;--w:20.3%;--h:35.0%;" aria-label="Personnages" title="Personnages"></a>
       <a class="zone laptop" href="quiz.html" style="--x:58.3%;--y:27.6%;--w:11.8%;--h:14.1%;" aria-label="Quiz" title="Quiz"></a>
       <a class="zone chair" href="admin.html" style="--x:42.6%;--y:37.0%;--w:12.3%;--h:27.4%;" aria-label="Administration" title="Administration"></a>
